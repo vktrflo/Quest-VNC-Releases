@@ -1,31 +1,27 @@
-# Quest VNC PC setup
+# Quest VNC Releases
 
-One-step setups that get a PC ready for the Quest VNC headset app: a VNC server plus the sound sender.
-Each one asks which port to use for the VNC server and for sound, and for a password, then prints what
-to enter in the app.
+Headset app and one-step Computer setups for Quest VNC (Quest VNC Server plus audio and microphone support).
 
-## Current version: 0.1.2
+## Current version: Quest VNC 0.13.69 / Computer Setups 0.1.7 (Server 0.4.3)
 
-Downloads for 0.1.2 are hosted as release assets (the per-user Windows zip is too large for GitHub's
-repository-file limit).
+Downloads for 0.1.7 are hosted as [v0.1.7 release assets](https://github.com/vktrflo/Quest-VNC-Releases/releases/tag/v0.1.7):
 
-- **Windows:** [QuestVncSetup-0.1.2-windows.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-windows.zip). Installs TightVNC Server and the sound sender. Unzip, then double-click `Install Quest VNC.cmd`.
-- **Windows (per-user, no admin):** [QuestVncSetup-0.1.2-windows-user.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-windows-user.zip). Installs both QuestVncServer and the sound sender **for your account only** — no `Program Files`, no Windows service, no admin. Choose either the GUI wizard (`QuestVncUserSetup.exe`) or the command-line wrapper (`Install Quest VNC (Per User).cmd`). Coexists with the legacy install.
-- **Linux:** [QuestVncSetup-0.1.2-linux.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-linux.zip). Sets up a TigerVNC virtual desktop and the sound sender. Unzip and run `./install.sh`.
-- **macOS:** [QuestVncSetup-0.1.2-macos.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-macos.zip). Turns on Screen Sharing (with guidance) and installs the sound sender. Unzip, then right-click `Install Quest VNC.command` and choose Open.
+- **Meta Quest APK:** [QuestVNC-0.13.69.apk](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.7/QuestVNC-0.13.69.apk). Sideload onto Quest (`adb install -r QuestVNC-0.13.69.apk` or SideQuest).
+- **Windows:** [QuestVncSetup-0.1.7-windows.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.7/QuestVncSetup-0.1.7-windows.zip). Installs Quest VNC Server 0.4.3 (Windows service), audio sender, and system tray. Unzip, then double-click `Install Quest VNC.cmd`.
+- **Linux:** [QuestVncSetup-0.1.7-linux.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.7/QuestVncSetup-0.1.7-linux.zip). Installs Quest VNC Server 0.4.3 and the audio sender. Unzip and run `./install.sh`.
+- **macOS:** [QuestVncSetup-0.1.7-macos.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.7/QuestVncSetup-0.1.7-macos.zip). Installs Quest VNC Server 0.4.3 with built-in audio and mic support. Unzip, then right-click `Install Quest VNC.command` and choose Open.
 
 Each zip has a README with details and uninstall steps.
 
-## Previous: 0.1.1
+## Previous: 0.1.2
 
-`setup-v0.1.1/` holds the previous release. The only difference is the per-user Windows zip: 0.1.2 adds the
-`QuestVncUserSetup.exe` GUI wizard and keeps the command-line wrapper.
+Downloads for 0.1.2 remain available on the [v0.1.2 release](https://github.com/vktrflo/Quest-VNC-Releases/releases/tag/v0.1.2):
 
-- **Windows:** [QuestVncSetup-0.1.1-windows.zip](setup-v0.1.1/QuestVncSetup-0.1.1-windows.zip).
-- **Windows (per-user, no admin):** [QuestVncSetup-0.1.1-windows-user.zip](setup-v0.1.1/QuestVncSetup-0.1.1-windows-user.zip).
-- **Linux:** [QuestVncSetup-0.1.1-linux.zip](setup-v0.1.1/QuestVncSetup-0.1.1-linux.zip).
-- **macOS:** [QuestVncSetup-0.1.1-macos.zip](setup-v0.1.1/QuestVncSetup-0.1.1-macos.zip).
+- **Windows:** [QuestVncSetup-0.1.2-windows.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-windows.zip)
+- **Windows (per-user, no admin):** [QuestVncSetup-0.1.2-windows-user.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-windows-user.zip)
+- **Linux:** [QuestVncSetup-0.1.2-linux.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-linux.zip)
+- **macOS:** [QuestVncSetup-0.1.2-macos.zip](https://github.com/vktrflo/Quest-VNC-Releases/releases/download/v0.1.2/QuestVncSetup-0.1.2-macos.zip)
 
-## Older: Quest VNC Server (shelved)
+## Older
 
-`v0.3.0/` and `latest.json` hold the last release of our own VNC server, which the setups above replace.
+`setup-v0.1.1/` holds the 0.1.1 zips, and `v0.3.0/` + `latest.json` hold the legacy 0.3.0 server release.
